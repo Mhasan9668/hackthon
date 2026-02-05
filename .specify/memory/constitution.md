@@ -1,55 +1,69 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# AI-Native Unified Book Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Specification-First Development
+All content and code must originate from written specifications before implementation begins. No development work occurs without a corresponding spec that defines requirements, acceptance criteria, and validation methods. This ensures deterministic, auditable AI outputs and prevents undocumented assumptions.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. AI as Collaborative Author
+AI serves as a collaborative partner in the authoring process, not an autonomous agent. Human oversight is maintained throughout content creation, with clear separation between content, specifications, and runtime artifacts. All AI contributions are versioned and traceable.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Content Integrity and Grounding
+All RAG responses must be strictly grounded in indexed book content only. No hallucinated content outside indexed sources is permitted. Selected-text queries must limit context to user-provided text, with clear refusal behavior when context is insufficient.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Security and Context Isolation
+Security and context isolation are designed by default. The architecture enforces strict boundaries between frontend, backend, and data stores. No direct frontend access to databases or vector stores is allowed, maintaining secure separation of concerns.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Deterministic and Auditable Outputs
+All prompts, specifications, and outputs must be versioned and traceable through the development lifecycle. The project must remain understandable, extendable, and auditable via specifications alone, ensuring reproducible builds and transparent decision-making.
 
-### [PRINCIPLE_6_NAME]
+### VI. Modular and Maintainable Architecture
+Technical content follows modular structure aligned with book chapters. The system maintains clear separation of concerns between frontend (Docusaurus), backend (FastAPI), AI layer (OpenAI Agents), and data stores (Qdrant, Neon Postgres).
 
+## Technical Standards
 
-[PRINCIPLE__DESCRIPTION]
+### Technology Stack Requirements
+- Frontend: Docusaurus (static, GitHub Pages compatible)
+- Backend: FastAPI
+- AI Layer: OpenAI Agents / ChatKit SDKs
+- Vector Store: Qdrant Cloud (Free Tier)
+- Database: Neon Serverless Postgres
+- No direct frontend access to databases or vector stores
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Content Quality Standards
+- Technical, instructional tone maintained throughout
+- All examples must be conceptually correct and reproducible
+- Content must be modular and aligned with book chapter structure
+- No undocumented assumptions or hidden logic allowed
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### RAG System Constraints
+- Full-book vs selected-text modes must be explicitly enforced
+- Responses must cite source material when possible
+- System must gracefully handle insufficient context scenarios
+- Content grounding verification required for all responses
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Specification Process
+- All features begin with written specifications in the specs/ directory
+- Specifications include clear acceptance criteria and validation methods
+- Implementation strictly follows specification without deviation
+- Changes to implementation require specification updates first
+
+### Quality Assurance
+- All code changes must pass automated tests
+- Content accuracy verified against specifications
+- RAG functionality tested with ground-truth datasets
+- Deployment pipeline includes security and content integrity checks
+
+### Review Process
+- Specifications reviewed before implementation begins
+- Code reviews verify compliance with architectural constraints
+- Content accuracy validated by subject matter experts
+- RAG behavior tested against edge cases and security concerns
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+The constitution supersedes all other development practices and architectural decisions. Amendments require formal documentation, stakeholder approval, and migration planning. All pull requests and code reviews must verify compliance with constitutional principles. Complexity must be justified with clear benefits that outweigh maintenance overhead.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-02-04 | **Last Amended**: 2026-02-04

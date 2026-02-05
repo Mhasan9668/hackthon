@@ -1,0 +1,34 @@
+{
+  "unversionedId": "module-3/isaac-sim",
+  "id": "module-3/isaac-sim",
+  "isDocsHomePage": false,
+  "title": "NVIDIA Isaac Sim – Photorealistic Intelligence",
+  "description": "Learn about NVIDIA Isaac Sim for photorealistic robotics simulation",
+  "source": "@site/docs/module-3/isaac-sim.md",
+  "sourceDirName": "module-3",
+  "slug": "/module-3/isaac-sim",
+  "permalink": "/docs/module-3/isaac-sim",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/isaac-sim.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "NVIDIA Isaac Sim – Photorealistic Intelligence",
+    "sidebar_label": "Isaac Sim",
+    "sidebar_position": 1,
+    "description": "Learn about NVIDIA Isaac Sim for photorealistic robotics simulation",
+    "next": {
+      "label": "Isaac ROS - Accelerated Robot Perception",
+      "id": "module-3/isaac-ros"
+    }
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+    "permalink": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+  },
+  "next": {
+    "title": "Isaac ROS",
+    "permalink": "/docs/module-3/isaac-ros"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "unversionedId": "module-4/quickstart",
+  "id": "module-4/quickstart",
+  "isDocsHomePage": false,
+  "title": "Quickstart Guide: RAG System for Docusaurus Book",
+  "description": "This guide provides a quick overview of how to set up and run the RAG system for your Docusaurus book.",
+  "source": "@site/docs/module-4/quickstart.md",
+  "sourceDirName": "module-4",
+  "slug": "/module-4/quickstart",
+  "permalink": "/docs/module-4/quickstart",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/quickstart.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Deployment Guide",
+    "permalink": "/docs/module-4/deployment-guide"
+  }
+}

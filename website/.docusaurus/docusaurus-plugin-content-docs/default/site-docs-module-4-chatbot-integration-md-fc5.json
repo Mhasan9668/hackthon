@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module-4/chatbot-integration",
+  "id": "module-4/chatbot-integration",
+  "isDocsHomePage": false,
+  "title": "Chatbot Integration Guide",
+  "description": "Guide for integrating the chatbot widget into Docusaurus pages",
+  "source": "@site/docs/module-4/chatbot-integration.md",
+  "sourceDirName": "module-4",
+  "slug": "/module-4/chatbot-integration",
+  "permalink": "/docs/module-4/chatbot-integration",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/chatbot-integration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Chatbot Integration Guide",
+    "sidebar_label": "Chatbot Integration",
+    "sidebar_position": 2,
+    "description": "Guide for integrating the chatbot widget into Docusaurus pages"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "RAG System Overview",
+    "permalink": "/docs/module-4/rag-system-overview"
+  },
+  "next": {
+    "title": "Deployment Guide",
+    "permalink": "/docs/module-4/deployment-guide"
+  }
+}

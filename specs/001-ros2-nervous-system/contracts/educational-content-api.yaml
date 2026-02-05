@@ -1,0 +1,76 @@
+# API Contract: Educational Content Management
+
+## Overview
+This API contract defines potential future endpoints for managing educational content, quizzes, and student progress tracking. While the current implementation is static, these contracts establish the interface for future interactive features.
+
+## Base URL
+`https://api.example.com/v1`
+
+## Endpoints
+
+### GET /modules/{moduleId}
+Retrieve module information and available chapters.
+
+**Request**:
+- Path: `/modules/module-1`
+- Headers: `Accept: application/json`
+
+**Response**:
+- Status: `200 OK`
+- Body:
+```json
+{
+  "id": "module-1",
+  "title": "The Robotic Nervous System (ROS 2)",
+  "description": "ROS 2 as the nervous system of a humanoid robot, enabling perception, communication, and action in the physical world.",
+  "chapters": [
+    {
+      "id": "chap-1-ros2-nervous-system",
+      "title": "ROS 2 as a Robotic Nervous System",
+      "order": 1,
+      "learningObjectives": ["Understand ROS 2 architecture", "Conceptual mapping of nodes to neurons"]
+    },
+    {
+      "id": "chap-2-communication-control",
+      "title": "Communication & Control in ROS 2",
+      "order": 2,
+      "learningObjectives": ["Master communication patterns", "Connect Python AI agents to controllers"]
+    },
+    {
+      "id": "chap-3-humanoid-structure-urdf",
+      "title": "Humanoid Structure & URDF",
+      "order": 3,
+      "learningObjectives": ["Understand URDF", "Learn kinematic structure"]
+    }
+  ],
+  "targetAudience": "AI and robotics students with Python knowledge",
+  "estimatedDuration": "4-6 hours"
+}
+```
+
+### GET /chapters/{chapterId}
+Retrieve specific chapter content and metadata.
+
+**Request**:
+- Path: `/chapters/chap-1-ros2-nervous-system`
+- Headers: `Accept: application/json`
+
+**Response**:
+- Status: `200 OK`
+- Body:
+```json
+{
+  "id": "chap-1-ros2-nervous-system",
+  "title": "ROS 2 as a Robotic Nervous System",
+  "module": "module-1",
+  "contentUrl": "/docs/module-1/chap-1-ros2-nervous-system.md",
+  "learningObjectives": [
+    "Understand the purpose of middleware in physical AI",
+    "Grasp ROS 2 architecture and distributed communication model",
+    "Apply conceptual mapping of nodes as neurons, topics as synapses"
+  ],
+  "prerequisites": ["Basic Python knowledge", "Introductory understanding of intelligent systems"],
+  "duration": "60-90 minutes",
+  "relatedTopics": ["Communication patterns", "URDF structure"]
+}
+```

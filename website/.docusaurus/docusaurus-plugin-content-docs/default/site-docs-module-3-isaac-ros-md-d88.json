@@ -1,0 +1,38 @@
+{
+  "unversionedId": "module-3/isaac-ros",
+  "id": "module-3/isaac-ros",
+  "isDocsHomePage": false,
+  "title": "Isaac ROS – Accelerated Robot Perception",
+  "description": "Explore Isaac ROS for accelerated robot perception and visual pipelines",
+  "source": "@site/docs/module-3/isaac-ros.md",
+  "sourceDirName": "module-3",
+  "slug": "/module-3/isaac-ros",
+  "permalink": "/docs/module-3/isaac-ros",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/isaac-ros.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Isaac ROS – Accelerated Robot Perception",
+    "sidebar_label": "Isaac ROS",
+    "sidebar_position": 2,
+    "description": "Explore Isaac ROS for accelerated robot perception and visual pipelines",
+    "prev": {
+      "label": "Isaac Sim - Photorealistic Intelligence",
+      "id": "module-3/isaac-sim"
+    },
+    "next": {
+      "label": "Nav2 - Intelligent Path Planning for Humanoids",
+      "id": "module-3/nav2"
+    }
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Isaac Sim",
+    "permalink": "/docs/module-3/isaac-sim"
+  },
+  "next": {
+    "title": "Nav2",
+    "permalink": "/docs/module-3/nav2"
+  }
+}

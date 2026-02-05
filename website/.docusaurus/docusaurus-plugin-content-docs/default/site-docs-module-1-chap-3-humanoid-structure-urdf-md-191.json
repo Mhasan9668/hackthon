@@ -1,0 +1,28 @@
+{
+  "unversionedId": "module-1/chap-3-humanoid-structure-urdf",
+  "id": "module-1/chap-3-humanoid-structure-urdf",
+  "isDocsHomePage": false,
+  "title": "Chapter 3: Humanoid Structure & URDF",
+  "description": "Learn about URDF (Unified Robot Description Format), understanding links, joints, and kinematic structure, and how physical structure enables motion and control in humanoid robots.",
+  "source": "@site/docs/module-1/chap-3-humanoid-structure-urdf.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/chap-3-humanoid-structure-urdf",
+  "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-3-humanoid-structure-urdf.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "description": "Learn about URDF (Unified Robot Description Format), understanding links, joints, and kinematic structure, and how physical structure enables motion and control in humanoid robots."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: Communication & Control in ROS 2",
+    "permalink": "/docs/module-1/chap-2-communication-control"
+  },
+  "next": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "permalink": "/docs/module-2-digital-twin/README"
+  }
+}

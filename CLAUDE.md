@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- JavaScript/TypeScript, Node.js (for Docusaurus development) + Docusaurus 3.x, React, Node.js, npm/yarn (001-ros2-nervous-system)
+- Static file storage (Markdown/MDX files) (001-ros2-nervous-system)
+
+## Recent Changes
+- 001-ros2-nervous-system: Added JavaScript/TypeScript, Node.js (for Docusaurus development) + Docusaurus 3.x, React, Node.js, npm/yarn

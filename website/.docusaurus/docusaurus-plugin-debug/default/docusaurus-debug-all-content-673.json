@@ -1,0 +1,971 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "versionLabel": "Next",
+          "versionPath": "/docs",
+          "tagsPath": "/docs/tags",
+          "versionEditUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs",
+          "versionEditUrlLocalized": "https://github.com/facebook/docusaurus/edit/main/website/i18n/en/docusaurus-plugin-content-docs/current",
+          "versionBanner": null,
+          "versionBadge": false,
+          "versionClassName": "docs-version-current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "/mnt/f/book/website/sidebars.js",
+          "contentPath": "/mnt/f/book/website/docs",
+          "contentPathLocalized": "/mnt/f/book/website/i18n/en/docusaurus-plugin-content-docs/current",
+          "mainDocId": "intro",
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "doc",
+                "id": "intro"
+              },
+              {
+                "type": "category",
+                "label": "Module 1: The Robotic Nervous System",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-1/chap-1-ros2-nervous-system"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-1/chap-2-communication-control"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-1/chap-3-humanoid-structure-urdf"
+                  }
+                ],
+                "collapsible": true,
+                "collapsed": true
+              },
+              {
+                "type": "category",
+                "label": "Module 2: Digital Twin (Gazebo & Unity)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-2-digital-twin/README"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+                  }
+                ],
+                "collapsible": true,
+                "collapsed": true
+              },
+              {
+                "type": "category",
+                "label": "Module 3: AI-Robot Brain (NVIDIA Isaac™)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-3/isaac-sim"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-3/isaac-ros"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-3/nav2"
+                  }
+                ],
+                "collapsible": true,
+                "collapsed": true
+              },
+              {
+                "type": "category",
+                "label": "Module 4: Knowledge Interaction & Deployment (RAG + Production)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-4/rag-system-overview"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-4/chatbot-integration"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-4/deployment-guide"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-4/quickstart"
+                  }
+                ],
+                "collapsible": true,
+                "collapsed": true
+              }
+            ]
+          },
+          "docs": [
+            {
+              "unversionedId": "intro",
+              "id": "intro",
+              "isDocsHomePage": false,
+              "title": "Introduction",
+              "description": "Welcome to the Physical AI & Humanoid Robotics course. This educational resource is designed for AI and robotics students with Python knowledge and introductory understanding of intelligent systems.",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/docs/intro",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Chapter 1: ROS 2 as a Robotic Nervous System",
+                "permalink": "/docs/module-1/chap-1-ros2-nervous-system"
+              }
+            },
+            {
+              "unversionedId": "module-1/chap-1-ros2-nervous-system",
+              "id": "module-1/chap-1-ros2-nervous-system",
+              "isDocsHomePage": false,
+              "title": "Chapter 1: ROS 2 as a Robotic Nervous System",
+              "description": "Learn how ROS 2 functions as the nervous system of a humanoid robot, understanding the purpose of middleware in physical AI, the distributed communication model, and conceptual mapping of nodes to neurons and topics to synapses.",
+              "source": "@site/docs/module-1/chap-1-ros2-nervous-system.md",
+              "sourceDirName": "module-1",
+              "slug": "/module-1/chap-1-ros2-nervous-system",
+              "permalink": "/docs/module-1/chap-1-ros2-nervous-system",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-1-ros2-nervous-system.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2,
+                "description": "Learn how ROS 2 functions as the nervous system of a humanoid robot, understanding the purpose of middleware in physical AI, the distributed communication model, and conceptual mapping of nodes to neurons and topics to synapses."
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction",
+                "permalink": "/docs/intro"
+              },
+              "next": {
+                "title": "Chapter 2: Communication & Control in ROS 2",
+                "permalink": "/docs/module-1/chap-2-communication-control"
+              }
+            },
+            {
+              "unversionedId": "module-1/chap-2-communication-control",
+              "id": "module-1/chap-2-communication-control",
+              "isDocsHomePage": false,
+              "title": "Chapter 2: Communication & Control in ROS 2",
+              "description": "Learn to work with nodes, topics, services, and actions, understanding data flow from sensors to actuators, and bridging Python AI agents to robot controllers using rclpy.",
+              "source": "@site/docs/module-1/chap-2-communication-control.md",
+              "sourceDirName": "module-1",
+              "slug": "/module-1/chap-2-communication-control",
+              "permalink": "/docs/module-1/chap-2-communication-control",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-2-communication-control.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3,
+                "description": "Learn to work with nodes, topics, services, and actions, understanding data flow from sensors to actuators, and bridging Python AI agents to robot controllers using rclpy."
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 1: ROS 2 as a Robotic Nervous System",
+                "permalink": "/docs/module-1/chap-1-ros2-nervous-system"
+              },
+              "next": {
+                "title": "Chapter 3: Humanoid Structure & URDF",
+                "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf"
+              }
+            },
+            {
+              "unversionedId": "module-1/chap-3-humanoid-structure-urdf",
+              "id": "module-1/chap-3-humanoid-structure-urdf",
+              "isDocsHomePage": false,
+              "title": "Chapter 3: Humanoid Structure & URDF",
+              "description": "Learn about URDF (Unified Robot Description Format), understanding links, joints, and kinematic structure, and how physical structure enables motion and control in humanoid robots.",
+              "source": "@site/docs/module-1/chap-3-humanoid-structure-urdf.md",
+              "sourceDirName": "module-1",
+              "slug": "/module-1/chap-3-humanoid-structure-urdf",
+              "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-3-humanoid-structure-urdf.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 4,
+              "frontMatter": {
+                "sidebar_position": 4,
+                "description": "Learn about URDF (Unified Robot Description Format), understanding links, joints, and kinematic structure, and how physical structure enables motion and control in humanoid robots."
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 2: Communication & Control in ROS 2",
+                "permalink": "/docs/module-1/chap-2-communication-control"
+              },
+              "next": {
+                "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+                "permalink": "/docs/module-2-digital-twin/README"
+              }
+            },
+            {
+              "unversionedId": "module-1/summary",
+              "id": "module-1/summary",
+              "isDocsHomePage": false,
+              "title": "Module 1 Summary: The Robotic Nervous System (ROS 2)",
+              "description": "Summary and conclusion of Module 1: The Robotic Nervous System (ROS 2)",
+              "source": "@site/docs/module-1/summary.md",
+              "sourceDirName": "module-1",
+              "slug": "/module-1/summary",
+              "permalink": "/docs/module-1/summary",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/summary.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 5,
+              "frontMatter": {
+                "sidebar_position": 5,
+                "description": "Summary and conclusion of Module 1: The Robotic Nervous System (ROS 2)"
+              }
+            },
+            {
+              "unversionedId": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "id": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "isDocsHomePage": false,
+              "title": "Chapter 1 — Digital Twins for Physical AI",
+              "description": "Understanding the concept of digital twins in robotics and their role in embodied intelligence",
+              "source": "@site/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai.md",
+              "sourceDirName": "module-2-digital-twin",
+              "slug": "/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2,
+                "title": "Chapter 1 — Digital Twins for Physical AI",
+                "description": "Understanding the concept of digital twins in robotics and their role in embodied intelligence"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+                "permalink": "/docs/module-2-digital-twin/README"
+              },
+              "next": {
+                "title": "Chapter 2 — Physics Simulation with Gazebo",
+                "permalink": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo"
+              }
+            },
+            {
+              "unversionedId": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "id": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "isDocsHomePage": false,
+              "title": "Chapter 2 — Physics Simulation with Gazebo",
+              "description": "Exploring physics simulation with Gazebo including gravity, collisions, and sensor modeling",
+              "source": "@site/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo.md",
+              "sourceDirName": "module-2-digital-twin",
+              "slug": "/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "permalink": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3,
+                "title": "Chapter 2 — Physics Simulation with Gazebo",
+                "description": "Exploring physics simulation with Gazebo including gravity, collisions, and sensor modeling"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 1 — Digital Twins for Physical AI",
+                "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+              },
+              "next": {
+                "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+                "permalink": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+              }
+            },
+            {
+              "unversionedId": "module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "id": "module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "isDocsHomePage": false,
+              "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+              "description": "Creating realistic visualizations and human-robot interaction with Unity",
+              "source": "@site/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity.md",
+              "sourceDirName": "module-2-digital-twin",
+              "slug": "/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "permalink": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 4,
+              "frontMatter": {
+                "sidebar_position": 4,
+                "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+                "description": "Creating realistic visualizations and human-robot interaction with Unity"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 2 — Physics Simulation with Gazebo",
+                "permalink": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo"
+              },
+              "next": {
+                "title": "Isaac Sim",
+                "permalink": "/docs/module-3/isaac-sim"
+              }
+            },
+            {
+              "unversionedId": "module-2-digital-twin/README",
+              "id": "module-2-digital-twin/README",
+              "isDocsHomePage": false,
+              "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+              "description": "Understanding digital twins in robotics and their role in embodied intelligence",
+              "source": "@site/docs/module-2-digital-twin/README.md",
+              "sourceDirName": "module-2-digital-twin",
+              "slug": "/module-2-digital-twin/README",
+              "permalink": "/docs/module-2-digital-twin/README",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/README.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1,
+                "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+                "description": "Understanding digital twins in robotics and their role in embodied intelligence"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 3: Humanoid Structure & URDF",
+                "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf"
+              },
+              "next": {
+                "title": "Chapter 1 — Digital Twins for Physical AI",
+                "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+              }
+            },
+            {
+              "unversionedId": "module-3/isaac-ros",
+              "id": "module-3/isaac-ros",
+              "isDocsHomePage": false,
+              "title": "Isaac ROS – Accelerated Robot Perception",
+              "description": "Explore Isaac ROS for accelerated robot perception and visual pipelines",
+              "source": "@site/docs/module-3/isaac-ros.md",
+              "sourceDirName": "module-3",
+              "slug": "/module-3/isaac-ros",
+              "permalink": "/docs/module-3/isaac-ros",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/isaac-ros.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "title": "Isaac ROS – Accelerated Robot Perception",
+                "sidebar_label": "Isaac ROS",
+                "sidebar_position": 2,
+                "description": "Explore Isaac ROS for accelerated robot perception and visual pipelines",
+                "prev": {
+                  "label": "Isaac Sim - Photorealistic Intelligence",
+                  "id": "module-3/isaac-sim"
+                },
+                "next": {
+                  "label": "Nav2 - Intelligent Path Planning for Humanoids",
+                  "id": "module-3/nav2"
+                }
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Isaac Sim",
+                "permalink": "/docs/module-3/isaac-sim"
+              },
+              "next": {
+                "title": "Nav2",
+                "permalink": "/docs/module-3/nav2"
+              }
+            },
+            {
+              "unversionedId": "module-3/isaac-sim",
+              "id": "module-3/isaac-sim",
+              "isDocsHomePage": false,
+              "title": "NVIDIA Isaac Sim – Photorealistic Intelligence",
+              "description": "Learn about NVIDIA Isaac Sim for photorealistic robotics simulation",
+              "source": "@site/docs/module-3/isaac-sim.md",
+              "sourceDirName": "module-3",
+              "slug": "/module-3/isaac-sim",
+              "permalink": "/docs/module-3/isaac-sim",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/isaac-sim.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "title": "NVIDIA Isaac Sim – Photorealistic Intelligence",
+                "sidebar_label": "Isaac Sim",
+                "sidebar_position": 1,
+                "description": "Learn about NVIDIA Isaac Sim for photorealistic robotics simulation",
+                "next": {
+                  "label": "Isaac ROS - Accelerated Robot Perception",
+                  "id": "module-3/isaac-ros"
+                }
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+                "permalink": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+              },
+              "next": {
+                "title": "Isaac ROS",
+                "permalink": "/docs/module-3/isaac-ros"
+              }
+            },
+            {
+              "unversionedId": "module-3/nav2",
+              "id": "module-3/nav2",
+              "isDocsHomePage": false,
+              "title": "Nav2 – Intelligent Path Planning for Humanoids",
+              "description": "Master Nav2 for intelligent path planning and navigation in humanoid robots",
+              "source": "@site/docs/module-3/nav2.md",
+              "sourceDirName": "module-3",
+              "slug": "/module-3/nav2",
+              "permalink": "/docs/module-3/nav2",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/nav2.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "title": "Nav2 – Intelligent Path Planning for Humanoids",
+                "sidebar_label": "Nav2",
+                "sidebar_position": 3,
+                "description": "Master Nav2 for intelligent path planning and navigation in humanoid robots",
+                "prev": {
+                  "label": "Isaac ROS - Accelerated Robot Perception",
+                  "id": "module-3/isaac-ros"
+                }
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Isaac ROS",
+                "permalink": "/docs/module-3/isaac-ros"
+              },
+              "next": {
+                "title": "RAG System Overview",
+                "permalink": "/docs/module-4/rag-system-overview"
+              }
+            },
+            {
+              "unversionedId": "module-4/chatbot-integration",
+              "id": "module-4/chatbot-integration",
+              "isDocsHomePage": false,
+              "title": "Chatbot Integration Guide",
+              "description": "Guide for integrating the chatbot widget into Docusaurus pages",
+              "source": "@site/docs/module-4/chatbot-integration.md",
+              "sourceDirName": "module-4",
+              "slug": "/module-4/chatbot-integration",
+              "permalink": "/docs/module-4/chatbot-integration",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/chatbot-integration.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "title": "Chatbot Integration Guide",
+                "sidebar_label": "Chatbot Integration",
+                "sidebar_position": 2,
+                "description": "Guide for integrating the chatbot widget into Docusaurus pages"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "RAG System Overview",
+                "permalink": "/docs/module-4/rag-system-overview"
+              },
+              "next": {
+                "title": "Deployment Guide",
+                "permalink": "/docs/module-4/deployment-guide"
+              }
+            },
+            {
+              "unversionedId": "module-4/deployment-guide",
+              "id": "module-4/deployment-guide",
+              "isDocsHomePage": false,
+              "title": "Deployment Guide",
+              "description": "Complete guide for deploying the RAG system with Docusaurus documentation",
+              "source": "@site/docs/module-4/deployment-guide.md",
+              "sourceDirName": "module-4",
+              "slug": "/module-4/deployment-guide",
+              "permalink": "/docs/module-4/deployment-guide",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/deployment-guide.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "title": "Deployment Guide",
+                "sidebar_label": "Deployment Guide",
+                "sidebar_position": 3,
+                "description": "Complete guide for deploying the RAG system with Docusaurus documentation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Chatbot Integration",
+                "permalink": "/docs/module-4/chatbot-integration"
+              },
+              "next": {
+                "title": "Quickstart Guide: RAG System for Docusaurus Book",
+                "permalink": "/docs/module-4/quickstart"
+              }
+            },
+            {
+              "unversionedId": "module-4/quickstart",
+              "id": "module-4/quickstart",
+              "isDocsHomePage": false,
+              "title": "Quickstart Guide: RAG System for Docusaurus Book",
+              "description": "This guide provides a quick overview of how to set up and run the RAG system for your Docusaurus book.",
+              "source": "@site/docs/module-4/quickstart.md",
+              "sourceDirName": "module-4",
+              "slug": "/module-4/quickstart",
+              "permalink": "/docs/module-4/quickstart",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/quickstart.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Deployment Guide",
+                "permalink": "/docs/module-4/deployment-guide"
+              }
+            },
+            {
+              "unversionedId": "module-4/rag-system-overview",
+              "id": "module-4/rag-system-overview",
+              "isDocsHomePage": false,
+              "title": "RAG System Architecture Overview",
+              "description": "Understanding the architecture of the Retrieval-Augmented Generation system",
+              "source": "@site/docs/module-4/rag-system-overview.md",
+              "sourceDirName": "module-4",
+              "slug": "/module-4/rag-system-overview",
+              "permalink": "/docs/module-4/rag-system-overview",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/rag-system-overview.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "title": "RAG System Architecture Overview",
+                "sidebar_label": "RAG System Overview",
+                "sidebar_position": 1,
+                "description": "Understanding the architecture of the Retrieval-Augmented Generation system"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Nav2",
+                "permalink": "/docs/module-3/nav2"
+              },
+              "next": {
+                "title": "Chatbot Integration",
+                "permalink": "/docs/module-4/chatbot-integration"
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/congratulations",
+              "id": "tutorial-basics/congratulations",
+              "isDocsHomePage": false,
+              "title": "Congratulations!",
+              "description": "You have just learned the basics of Docusaurus and made some changes to the initial template.",
+              "source": "@site/docs/tutorial-basics/congratulations.md",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/congratulations",
+              "permalink": "/docs/tutorial-basics/congratulations",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/congratulations.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 6,
+              "frontMatter": {
+                "sidebar_position": 6
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/create-a-blog-post",
+              "id": "tutorial-basics/create-a-blog-post",
+              "isDocsHomePage": false,
+              "title": "Create a Blog Post",
+              "description": "Docusaurus creates a page for each blog post, but also a blog index page, a tag system, an RSS feed...",
+              "source": "@site/docs/tutorial-basics/create-a-blog-post.md",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/create-a-blog-post",
+              "permalink": "/docs/tutorial-basics/create-a-blog-post",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/create-a-blog-post.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 3,
+              "frontMatter": {
+                "sidebar_position": 3
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/create-a-document",
+              "id": "tutorial-basics/create-a-document",
+              "isDocsHomePage": false,
+              "title": "Create a Document",
+              "description": "Documents are groups of pages connected through:",
+              "source": "@site/docs/tutorial-basics/create-a-document.md",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/create-a-document",
+              "permalink": "/docs/tutorial-basics/create-a-document",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/create-a-document.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/create-a-page",
+              "id": "tutorial-basics/create-a-page",
+              "isDocsHomePage": false,
+              "title": "Create a Page",
+              "description": "Add Markdown or React files to src/pages to create a standalone page:",
+              "source": "@site/docs/tutorial-basics/create-a-page.md",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/create-a-page",
+              "permalink": "/docs/tutorial-basics/create-a-page",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/create-a-page.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/deploy-your-site",
+              "id": "tutorial-basics/deploy-your-site",
+              "isDocsHomePage": false,
+              "title": "Deploy your site",
+              "description": "Docusaurus is a static-site-generator (also called Jamstack).",
+              "source": "@site/docs/tutorial-basics/deploy-your-site.md",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/deploy-your-site",
+              "permalink": "/docs/tutorial-basics/deploy-your-site",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/deploy-your-site.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 5,
+              "frontMatter": {
+                "sidebar_position": 5
+              }
+            },
+            {
+              "unversionedId": "tutorial-basics/markdown-features",
+              "id": "tutorial-basics/markdown-features",
+              "isDocsHomePage": false,
+              "title": "Markdown Features",
+              "description": "Docusaurus supports Markdown and a few additional features.",
+              "source": "@site/docs/tutorial-basics/markdown-features.mdx",
+              "sourceDirName": "tutorial-basics",
+              "slug": "/tutorial-basics/markdown-features",
+              "permalink": "/docs/tutorial-basics/markdown-features",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-basics/markdown-features.mdx",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 4,
+              "frontMatter": {
+                "sidebar_position": 4
+              }
+            },
+            {
+              "unversionedId": "tutorial-extras/manage-docs-versions",
+              "id": "tutorial-extras/manage-docs-versions",
+              "isDocsHomePage": false,
+              "title": "Manage Docs Versions",
+              "description": "Docusaurus can manage multiple versions of your docs.",
+              "source": "@site/docs/tutorial-extras/manage-docs-versions.md",
+              "sourceDirName": "tutorial-extras",
+              "slug": "/tutorial-extras/manage-docs-versions",
+              "permalink": "/docs/tutorial-extras/manage-docs-versions",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-extras/manage-docs-versions.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              }
+            },
+            {
+              "unversionedId": "tutorial-extras/translate-your-site",
+              "id": "tutorial-extras/translate-your-site",
+              "isDocsHomePage": false,
+              "title": "Translate your site",
+              "description": "Let's translate docs/intro.md to French.",
+              "source": "@site/docs/tutorial-extras/translate-your-site.md",
+              "sourceDirName": "tutorial-extras",
+              "slug": "/tutorial-extras/translate-your-site",
+              "permalink": "/docs/tutorial-extras/translate-your-site",
+              "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/tutorial-extras/translate-your-site.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 2,
+              "frontMatter": {
+                "sidebar_position": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [
+        {
+          "id": "welcome",
+          "metadata": {
+            "permalink": "/blog/welcome",
+            "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/blog/blog/2021-08-26-welcome/index.md",
+            "source": "@site/blog/2021-08-26-welcome/index.md",
+            "title": "Welcome",
+            "description": "Docusaurus blogging features are powered by the blog plugin.",
+            "date": "2021-08-26T00:00:00.000Z",
+            "formattedDate": "August 26, 2021",
+            "tags": [
+              {
+                "label": "facebook",
+                "permalink": "/blog/tags/facebook"
+              },
+              {
+                "label": "hello",
+                "permalink": "/blog/tags/hello"
+              },
+              {
+                "label": "docusaurus",
+                "permalink": "/blog/tags/docusaurus"
+              }
+            ],
+            "readingTime": 0.405,
+            "truncated": false,
+            "authors": [
+              {
+                "name": "Sébastien Lorber",
+                "title": "Docusaurus maintainer",
+                "url": "https://sebastienlorber.com",
+                "imageURL": "https://github.com/slorber.png",
+                "key": "slorber"
+              },
+              {
+                "name": "Yangshun Tay",
+                "title": "Front End Engineer @ Facebook",
+                "url": "https://github.com/yangshun",
+                "imageURL": "https://github.com/yangshun.png",
+                "key": "yangshun"
+              }
+            ],
+            "nextItem": {
+              "title": "MDX Blog Post",
+              "permalink": "/blog/mdx-blog-post"
+            }
+          }
+        },
+        {
+          "id": "mdx-blog-post",
+          "metadata": {
+            "permalink": "/blog/mdx-blog-post",
+            "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/blog/blog/2021-08-01-mdx-blog-post.mdx",
+            "source": "@site/blog/2021-08-01-mdx-blog-post.mdx",
+            "title": "MDX Blog Post",
+            "description": "Blog posts support Docusaurus Markdown features, such as MDX.",
+            "date": "2021-08-01T00:00:00.000Z",
+            "formattedDate": "August 1, 2021",
+            "tags": [
+              {
+                "label": "docusaurus",
+                "permalink": "/blog/tags/docusaurus"
+              }
+            ],
+            "readingTime": 0.175,
+            "truncated": false,
+            "authors": [
+              {
+                "name": "Sébastien Lorber",
+                "title": "Docusaurus maintainer",
+                "url": "https://sebastienlorber.com",
+                "imageURL": "https://github.com/slorber.png",
+                "key": "slorber"
+              }
+            ],
+            "prevItem": {
+              "title": "Welcome",
+              "permalink": "/blog/welcome"
+            },
+            "nextItem": {
+              "title": "Long Blog Post",
+              "permalink": "/blog/long-blog-post"
+            }
+          }
+        },
+        {
+          "id": "long-blog-post",
+          "metadata": {
+            "permalink": "/blog/long-blog-post",
+            "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/blog/blog/2019-05-29-long-blog-post.md",
+            "source": "@site/blog/2019-05-29-long-blog-post.md",
+            "title": "Long Blog Post",
+            "description": "This is the summary of a very long blog post,",
+            "date": "2019-05-29T00:00:00.000Z",
+            "formattedDate": "May 29, 2019",
+            "tags": [
+              {
+                "label": "hello",
+                "permalink": "/blog/tags/hello"
+              },
+              {
+                "label": "docusaurus",
+                "permalink": "/blog/tags/docusaurus"
+              }
+            ],
+            "readingTime": 2.05,
+            "truncated": true,
+            "authors": [
+              {
+                "name": "Endilie Yacop Sucipto",
+                "title": "Maintainer of Docusaurus",
+                "url": "https://github.com/endiliey",
+                "imageURL": "https://github.com/endiliey.png",
+                "key": "endi"
+              }
+            ],
+            "prevItem": {
+              "title": "MDX Blog Post",
+              "permalink": "/blog/mdx-blog-post"
+            },
+            "nextItem": {
+              "title": "First Blog Post",
+              "permalink": "/blog/first-blog-post"
+            }
+          }
+        },
+        {
+          "id": "first-blog-post",
+          "metadata": {
+            "permalink": "/blog/first-blog-post",
+            "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/blog/blog/2019-05-28-first-blog-post.md",
+            "source": "@site/blog/2019-05-28-first-blog-post.md",
+            "title": "First Blog Post",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque elementum dignissim ultricies. Fusce rhoncus ipsum tempor eros aliquam consequat. Lorem ipsum dolor sit amet",
+            "date": "2019-05-28T00:00:00.000Z",
+            "formattedDate": "May 28, 2019",
+            "tags": [
+              {
+                "label": "hola",
+                "permalink": "/blog/tags/hola"
+              },
+              {
+                "label": "docusaurus",
+                "permalink": "/blog/tags/docusaurus"
+              }
+            ],
+            "readingTime": 0.12,
+            "truncated": false,
+            "authors": [
+              {
+                "name": "Gao Wei",
+                "title": "Docusaurus Core Team",
+                "url": "https://github.com/wgao19",
+                "image_url": "https://github.com/wgao19.png",
+                "imageURL": "https://github.com/wgao19.png"
+              }
+            ],
+            "prevItem": {
+              "title": "Long Blog Post",
+              "permalink": "/blog/long-blog-post"
+            }
+          }
+        }
+      ],
+      "blogListPaginated": [
+        {
+          "metadata": {
+            "permalink": "/blog",
+            "page": 1,
+            "postsPerPage": 10,
+            "totalPages": 1,
+            "totalCount": 4,
+            "previousPage": null,
+            "nextPage": null,
+            "blogDescription": "Blog",
+            "blogTitle": "Blog"
+          },
+          "items": [
+            "welcome",
+            "mdx-blog-post",
+            "long-blog-post",
+            "first-blog-post"
+          ]
+        }
+      ],
+      "blogTags": {
+        "/blog/tags/facebook": {
+          "name": "facebook",
+          "items": [
+            "welcome"
+          ],
+          "permalink": "/blog/tags/facebook"
+        },
+        "/blog/tags/hello": {
+          "name": "hello",
+          "items": [
+            "welcome",
+            "long-blog-post"
+          ],
+          "permalink": "/blog/tags/hello"
+        },
+        "/blog/tags/docusaurus": {
+          "name": "docusaurus",
+          "items": [
+            "welcome",
+            "mdx-blog-post",
+            "long-blog-post",
+            "first-blog-post"
+          ],
+          "permalink": "/blog/tags/docusaurus"
+        },
+        "/blog/tags/hola": {
+          "name": "hola",
+          "items": [
+            "first-blog-post"
+          ],
+          "permalink": "/blog/tags/hola"
+        }
+      },
+      "blogTagsListPath": "/blog/tags"
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/",
+        "source": "@site/src/pages/index.js"
+      },
+      {
+        "type": "mdx",
+        "permalink": "/markdown-page",
+        "source": "@site/src/pages/markdown-page.md"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {
+    "default": null
+  },
+  "docusaurus-theme-classic": {
+    "default": null
+  }
+}

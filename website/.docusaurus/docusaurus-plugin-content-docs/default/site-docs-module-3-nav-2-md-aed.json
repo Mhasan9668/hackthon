@@ -1,0 +1,34 @@
+{
+  "unversionedId": "module-3/nav2",
+  "id": "module-3/nav2",
+  "isDocsHomePage": false,
+  "title": "Nav2 – Intelligent Path Planning for Humanoids",
+  "description": "Master Nav2 for intelligent path planning and navigation in humanoid robots",
+  "source": "@site/docs/module-3/nav2.md",
+  "sourceDirName": "module-3",
+  "slug": "/module-3/nav2",
+  "permalink": "/docs/module-3/nav2",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-3/nav2.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Nav2 – Intelligent Path Planning for Humanoids",
+    "sidebar_label": "Nav2",
+    "sidebar_position": 3,
+    "description": "Master Nav2 for intelligent path planning and navigation in humanoid robots",
+    "prev": {
+      "label": "Isaac ROS - Accelerated Robot Perception",
+      "id": "module-3/isaac-ros"
+    }
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Isaac ROS",
+    "permalink": "/docs/module-3/isaac-ros"
+  },
+  "next": {
+    "title": "RAG System Overview",
+    "permalink": "/docs/module-4/rag-system-overview"
+  }
+}

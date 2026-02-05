@@ -1,0 +1,29 @@
+{
+  "unversionedId": "module-2-digital-twin/README",
+  "id": "module-2-digital-twin/README",
+  "isDocsHomePage": false,
+  "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+  "description": "Understanding digital twins in robotics and their role in embodied intelligence",
+  "source": "@site/docs/module-2-digital-twin/README.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/README",
+  "permalink": "/docs/module-2-digital-twin/README",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/README.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "description": "Understanding digital twins in robotics and their role in embodied intelligence"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3: Humanoid Structure & URDF",
+    "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf"
+  },
+  "next": {
+    "title": "Chapter 1 — Digital Twins for Physical AI",
+    "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+  }
+}

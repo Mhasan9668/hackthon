@@ -1,0 +1,28 @@
+{
+  "unversionedId": "module-1/chap-1-ros2-nervous-system",
+  "id": "module-1/chap-1-ros2-nervous-system",
+  "isDocsHomePage": false,
+  "title": "Chapter 1: ROS 2 as a Robotic Nervous System",
+  "description": "Learn how ROS 2 functions as the nervous system of a humanoid robot, understanding the purpose of middleware in physical AI, the distributed communication model, and conceptual mapping of nodes to neurons and topics to synapses.",
+  "source": "@site/docs/module-1/chap-1-ros2-nervous-system.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/chap-1-ros2-nervous-system",
+  "permalink": "/docs/module-1/chap-1-ros2-nervous-system",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-1-ros2-nervous-system.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "description": "Learn how ROS 2 functions as the nervous system of a humanoid robot, understanding the purpose of middleware in physical AI, the distributed communication model, and conceptual mapping of nodes to neurons and topics to synapses."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/intro"
+  },
+  "next": {
+    "title": "Chapter 2: Communication & Control in ROS 2",
+    "permalink": "/docs/module-1/chap-2-communication-control"
+  }
+}

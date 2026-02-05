@@ -1,0 +1,129 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chap-1-ros2-nervous-system",
+              "path": "/docs/module-1/chap-1-ros2-nervous-system",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chap-2-communication-control",
+              "path": "/docs/module-1/chap-2-communication-control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chap-3-humanoid-structure-urdf",
+              "path": "/docs/module-1/chap-3-humanoid-structure-urdf",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/summary",
+              "path": "/docs/module-1/summary"
+            },
+            {
+              "id": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "path": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "path": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "path": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/README",
+              "path": "/docs/module-2-digital-twin/README",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/isaac-ros",
+              "path": "/docs/module-3/isaac-ros",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/isaac-sim",
+              "path": "/docs/module-3/isaac-sim",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/nav2",
+              "path": "/docs/module-3/nav2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/chatbot-integration",
+              "path": "/docs/module-4/chatbot-integration",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/deployment-guide",
+              "path": "/docs/module-4/deployment-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/quickstart",
+              "path": "/docs/module-4/quickstart",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/rag-system-overview",
+              "path": "/docs/module-4/rag-system-overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/docs/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/docs/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/docs/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/docs/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/docs/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/docs/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/docs/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/docs/tutorial-extras/translate-your-site"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

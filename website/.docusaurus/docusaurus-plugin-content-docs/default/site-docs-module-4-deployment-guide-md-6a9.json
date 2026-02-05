@@ -1,0 +1,30 @@
+{
+  "unversionedId": "module-4/deployment-guide",
+  "id": "module-4/deployment-guide",
+  "isDocsHomePage": false,
+  "title": "Deployment Guide",
+  "description": "Complete guide for deploying the RAG system with Docusaurus documentation",
+  "source": "@site/docs/module-4/deployment-guide.md",
+  "sourceDirName": "module-4",
+  "slug": "/module-4/deployment-guide",
+  "permalink": "/docs/module-4/deployment-guide",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-4/deployment-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Deployment Guide",
+    "sidebar_label": "Deployment Guide",
+    "sidebar_position": 3,
+    "description": "Complete guide for deploying the RAG system with Docusaurus documentation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chatbot Integration",
+    "permalink": "/docs/module-4/chatbot-integration"
+  },
+  "next": {
+    "title": "Quickstart Guide: RAG System for Docusaurus Book",
+    "permalink": "/docs/module-4/quickstart"
+  }
+}

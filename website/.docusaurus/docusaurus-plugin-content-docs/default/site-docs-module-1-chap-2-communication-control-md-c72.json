@@ -1,0 +1,28 @@
+{
+  "unversionedId": "module-1/chap-2-communication-control",
+  "id": "module-1/chap-2-communication-control",
+  "isDocsHomePage": false,
+  "title": "Chapter 2: Communication & Control in ROS 2",
+  "description": "Learn to work with nodes, topics, services, and actions, understanding data flow from sensors to actuators, and bridging Python AI agents to robot controllers using rclpy.",
+  "source": "@site/docs/module-1/chap-2-communication-control.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/chap-2-communication-control",
+  "permalink": "/docs/module-1/chap-2-communication-control",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/chap-2-communication-control.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "description": "Learn to work with nodes, topics, services, and actions, understanding data flow from sensors to actuators, and bridging Python AI agents to robot controllers using rclpy."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1: ROS 2 as a Robotic Nervous System",
+    "permalink": "/docs/module-1/chap-1-ros2-nervous-system"
+  },
+  "next": {
+    "title": "Chapter 3: Humanoid Structure & URDF",
+    "permalink": "/docs/module-1/chap-3-humanoid-structure-urdf"
+  }
+}

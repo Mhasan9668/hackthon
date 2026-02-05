@@ -1,0 +1,29 @@
+{
+  "unversionedId": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+  "id": "module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+  "isDocsHomePage": false,
+  "title": "Chapter 1 — Digital Twins for Physical AI",
+  "description": "Understanding the concept of digital twins in robotics and their role in embodied intelligence",
+  "source": "@site/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+  "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Chapter 1 — Digital Twins for Physical AI",
+    "description": "Understanding the concept of digital twins in robotics and their role in embodied intelligence"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "permalink": "/docs/module-2-digital-twin/README"
+  },
+  "next": {
+    "title": "Chapter 2 — Physics Simulation with Gazebo",
+    "permalink": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo"
+  }
+}

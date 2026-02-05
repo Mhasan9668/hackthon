@@ -1,0 +1,120 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introduction",
+        "href": "/docs/intro"
+      },
+      {
+        "type": "category",
+        "label": "Module 1: The Robotic Nervous System",
+        "items": [
+          {
+            "type": "link",
+            "label": "Chapter 1: ROS 2 as a Robotic Nervous System",
+            "href": "/docs/module-1/chap-1-ros2-nervous-system"
+          },
+          {
+            "type": "link",
+            "label": "Chapter 2: Communication & Control in ROS 2",
+            "href": "/docs/module-1/chap-2-communication-control"
+          },
+          {
+            "type": "link",
+            "label": "Chapter 3: Humanoid Structure & URDF",
+            "href": "/docs/module-1/chap-3-humanoid-structure-urdf"
+          }
+        ],
+        "collapsible": true,
+        "collapsed": true
+      },
+      {
+        "type": "category",
+        "label": "Module 2: Digital Twin (Gazebo & Unity)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Module 2 - The Digital Twin (Gazebo & Unity)",
+            "href": "/docs/module-2-digital-twin/README"
+          },
+          {
+            "type": "link",
+            "label": "Chapter 1 — Digital Twins for Physical AI",
+            "href": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+          },
+          {
+            "type": "link",
+            "label": "Chapter 2 — Physics Simulation with Gazebo",
+            "href": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo"
+          },
+          {
+            "type": "link",
+            "label": "Chapter 3 — High-Fidelity Interaction with Unity",
+            "href": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+          }
+        ],
+        "collapsible": true,
+        "collapsed": true
+      },
+      {
+        "type": "category",
+        "label": "Module 3: AI-Robot Brain (NVIDIA Isaac™)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Isaac Sim",
+            "href": "/docs/module-3/isaac-sim"
+          },
+          {
+            "type": "link",
+            "label": "Isaac ROS",
+            "href": "/docs/module-3/isaac-ros"
+          },
+          {
+            "type": "link",
+            "label": "Nav2",
+            "href": "/docs/module-3/nav2"
+          }
+        ],
+        "collapsible": true,
+        "collapsed": true
+      },
+      {
+        "type": "category",
+        "label": "Module 4: Knowledge Interaction & Deployment (RAG + Production)",
+        "items": [
+          {
+            "type": "link",
+            "label": "RAG System Overview",
+            "href": "/docs/module-4/rag-system-overview"
+          },
+          {
+            "type": "link",
+            "label": "Chatbot Integration",
+            "href": "/docs/module-4/chatbot-integration"
+          },
+          {
+            "type": "link",
+            "label": "Deployment Guide",
+            "href": "/docs/module-4/deployment-guide"
+          },
+          {
+            "type": "link",
+            "label": "Quickstart Guide: RAG System for Docusaurus Book",
+            "href": "/docs/module-4/quickstart"
+          }
+        ],
+        "collapsible": true,
+        "collapsed": true
+      }
+    ]
+  }
+}

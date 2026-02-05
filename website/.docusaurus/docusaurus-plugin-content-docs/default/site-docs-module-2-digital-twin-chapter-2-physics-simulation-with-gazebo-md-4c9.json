@@ -1,0 +1,29 @@
+{
+  "unversionedId": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+  "id": "module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+  "isDocsHomePage": false,
+  "title": "Chapter 2 — Physics Simulation with Gazebo",
+  "description": "Exploring physics simulation with Gazebo including gravity, collisions, and sensor modeling",
+  "source": "@site/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+  "permalink": "/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-2-digital-twin/chapter-2-physics-simulation-with-gazebo.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Chapter 2 — Physics Simulation with Gazebo",
+    "description": "Exploring physics simulation with Gazebo including gravity, collisions, and sensor modeling"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1 — Digital Twins for Physical AI",
+    "permalink": "/docs/module-2-digital-twin/chapter-1-digital-twins-for-physical-ai"
+  },
+  "next": {
+    "title": "Chapter 3 — High-Fidelity Interaction with Unity",
+    "permalink": "/docs/module-2-digital-twin/chapter-3-high-fidelity-interaction-with-unity"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "unversionedId": "module-1/summary",
+  "id": "module-1/summary",
+  "isDocsHomePage": false,
+  "title": "Module 1 Summary: The Robotic Nervous System (ROS 2)",
+  "description": "Summary and conclusion of Module 1: The Robotic Nervous System (ROS 2)",
+  "source": "@site/docs/module-1/summary.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/summary",
+  "permalink": "/docs/module-1/summary",
+  "editUrl": "https://github.com/facebook/docusaurus/edit/main/website/docs/module-1/summary.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "description": "Summary and conclusion of Module 1: The Robotic Nervous System (ROS 2)"
+  }
+}
