@@ -6,7 +6,7 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 (module.exports = {
   title: 'Physical AI & Humanoid Robotics',
   tagline: 'Unified Course Book - Module 1: The Robotic Nervous System (ROS 2)',
-  url: 'https://your-ros2-course-site.com',
+  url: 'https://hackthon-one-zeta.vercel.app/',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
